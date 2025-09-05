@@ -1,0 +1,196 @@
+/* src/App.css */
+:root {
+  --bg-color: #1a1a2e;
+  --card-bg: #16213e;
+  --primary-color: #0f3460;
+  --secondary-color: #e94560;
+  --text-color: #e0e0e0;
+  --border-color: #5372f0;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: var(--primary-color);
+  padding: 20px;
+  color: white;
+  border-bottom: 2px solid var(--border-color);
+}
+
+main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Card base style */
+.card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Bar */
+.search-container form {
+  display: flex;
+  gap: 10px;
+}
+.search-container input {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+.search-container button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: var(--border-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.search-container button:hover {
+  background-color: #3a58d6;
+}
+.search-container button:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.search-results {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  background: var(--card-bg);
+  border-radius: 5px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+.search-results li {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--primary-color);
+  cursor: pointer;
+}
+.search-results li:hover {
+  background-color: var(--primary-color);
+}
+
+/* Stock Details */
+.stock-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+.full-width {
+  grid-column: 1 / -1;
+}
+.price-card .price-value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.price-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 15px;
+}
+.financials-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+.financial-card {
+  flex: 0 0 220px;
+  padding: 15px;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+/* AI Components */
+.ai-card button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.ai-response pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  background: var(--bg-color);
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* AI Chat */
+.chat-history {
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid var(--primary-color);
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.chat-message {
+  margin-bottom: 10px;
+}
+.chat-message p {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 15px;
+  margin: 0;
+  max-width: 80%;
+}
+.chat-message.user {
+  text-align: right;
+}
+.chat-message.user p {
+  background-color: var(--border-color);
+  color: white;
+}
+.chat-message.ai p {
+  background-color: var(--primary-color);
+}
+.chat-input-form {
+  display: flex;
+  gap: 10px;
+}
+.chat-input-form input {
+  flex-grow: 1;
+}
+
+/* Utility */
+.error-message {
+  color: var(--secondary-color);
+  margin-top: 10px;
+}
+.placeholder, .loader {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #aaa;
+}

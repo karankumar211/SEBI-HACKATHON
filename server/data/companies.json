@@ -1,0 +1,36 @@
+{
+  "INFY.NS": {
+    "name": "Infosys Limited",
+    "about": "Infosys Limited is an Indian multinational information technology company that provides business consulting, information technology and outsourcing services. The company was founded in Pune and is headquartered in Bangalore.",
+    "ipoAnalysis": {
+      "objective": "The primary objectives of the Infosys IPO in 1993 were to raise capital for expansion, including setting up new development centers, and to gain visibility in the Indian market as a publicly-traded company.",
+      "performanceSinceIpo": "Infosys has shown phenomenal growth since its IPO. It has consistently been a wealth creator for investors through stock price appreciation and frequent bonus share issues and dividends.",
+      "riskFactors": [
+        "High dependency on clients from the US and European markets, making it vulnerable to economic downturns in those regions.",
+        "Intense competition from other global and Indian IT services giants like TCS, Accenture, and Wipro.",
+        "Currency fluctuation risks, as a significant portion of its revenue is in foreign currencies.",
+        "Employee attrition and the challenge of retaining top talent in a competitive industry."
+      ]
+    },
+    "quarterlyInfo": [
+      {
+        "quarter": "Q2 2025",
+        "revenue": "₹38,994 Cr",
+        "netProfit": "₹6,212 Cr",
+        "highlights": "Strong deal wins in digital transformation projects."
+      },
+      {
+        "quarter": "Q1 2025",
+        "revenue": "₹37,933 Cr",
+        "netProfit": "₹5,945 Cr",
+        "highlights": "Moderate growth amid global macroeconomic uncertainty."
+      }
+    ]
+  },
+  "TCS.NS": {
+    "name": "Tata Consultancy Services",
+    "about": "...",
+    "ipoAnalysis": { "...": "..." },
+    "quarterlyInfo": []
+  }
+}
